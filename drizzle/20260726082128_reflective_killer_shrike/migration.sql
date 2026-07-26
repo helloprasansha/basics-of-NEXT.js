@@ -1,0 +1,1 @@
+ALTER TABLE "users" DROP CONSTRAINT "users_gender_key";
